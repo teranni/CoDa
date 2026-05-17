@@ -1,0 +1,26 @@
+Character,           Power,  Speed,  Defense,  Range,  Recovery,    Main
+Mario,                 20,     20,      20,      20,       20,        1
+Donkey Kong,           30,     10,      30,      15,       15,        1
+Link,                  22,     12,      20,      30,       16,        1
+Samus,                 18,     12,      22,      30,       18,        1
+Yoshi,                 18,     22,      20,      15,       25,        0
+Kirby,                 14,     18,      16,      12,       40,        1
+Fox,                   16,     30,      14,      15,       25,        1 
+Pikachu,               14,     32,      12,      14,       28,        0  
+Luigi,                 28,     14,      18,      18,       22,        1
+Captain Falcon,        26,     30,      18,      12,       14,        1
+Jigglypuff,            12,     22,       8,      10,       48,        0
+Peach,                 20,     14,      18,      18,       30,        0
+Bowser,                34,      8,      36,      12,       10,        0
+Zelda,                 22,     12,      16,      28,       22,        0
+Sheik,                 12,     34,      12,      18,       24,        0
+Ganondorf,             38,      6,      28,      14,       14,        0
+Marth,                 24,     22,      18,      26,       10,        1
+Mr. Game & Watch,      18,     26,      12,      20,       24,        1
+Meta Knight,           18,     28,      14,      18,       22,        0
+Pit,                   20,     20,      16,      18,       26,        1
+Zero Suit Samus,       16,     32,      12,      16,       24,        1
+Wario,                 26,     18,      22,      14,       20,        0
+Snake,                 28,     10,      26,      26,       10,        1
+Ike,                   32,     12,      24,      22,       10,        1
+Pokemon Trainer,       20,     18,      18,      20,       24,        1
