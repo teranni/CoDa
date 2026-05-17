@@ -3,7 +3,7 @@ import numpy as np
 import matplotlib.pyplot as plt
 import scipy.stats as ss
 from scipy.cluster.vq import kmeans
-from som import MiniSOM, plot_umatrix_with_labels
+from Exercises.som import MiniSOM, plot_umatrix_with_labels
 
 print('\nExercise 8.1')
 
